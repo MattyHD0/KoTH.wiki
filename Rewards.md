@@ -28,3 +28,4 @@ To create an command type reward you should execute `/koth reward create <reward
 * Chances are the chances that the player will receive the reward when rolled upon gaining a koth
 * You cannot have two or more rewards with the same ID
 * You cannot use PlaceholderAPI placeholders in rewards
+* You can't set different rewards for each koth
