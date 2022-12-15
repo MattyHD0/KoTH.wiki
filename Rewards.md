@@ -21,7 +21,7 @@ To create an command type reward you should execute `/koth reward create <reward
                        ↓              ↓
 /koth reward create reward2 command 100.0 give %player% minecraft:diamond_sword
                                ↑                           ↑
-                         Reward Chances                 Command
+                          Reward Type                   Command
 ```
 
 **Annotations**
