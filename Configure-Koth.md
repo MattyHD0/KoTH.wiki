@@ -1,11 +1,10 @@
 # Configure Koth
 
-To configure a koth first of all you will have to get the wand of the plugin, to get it run the command `/koth givewand`.
+1. To configure a koth first of all you will have to get the wand of the plugin, to get it run the command `/koth givewand`.
+2. Then with the wand that you received you will have to select the area that the players will have to dominate by selecting two blocks (as in worldedit).
+3. After selecting the two blocks you execute the following command `/koth create <id> <name>`.
 
-Then with the wand that you received you will have to select the area that the players will have to dominate by selecting two blocks (as in worldedit).
-
-After selecting the two blocks you execute the following command `/koth create <id> <name>`.
-
+Example:
 ```
                      Koth Name 
                          ↓
